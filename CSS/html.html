@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>My CSS Practice Page</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    /* Inline CSS for demonstration; you can keep this in styles.css */
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #ffffff;
+      color: #333;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      scroll-behavior: smooth;
+    }
+body {
+    margin: 0;         /* Remove page margin */
+    padding: 0;        /* Remove page padding */
+    background-color: #ffffff;
+    color: #333;
+    scroll-behavior: smooth;
+}
+.top-cards {
+    display: flex;
+    justify-content: center;
+    gap: 0;            /* Remove gap between cards */
+    padding: 0;        /* Remove top/bottom padding */
+    flex-wrap: wrap;
+}
+
+.card {
+    width: 300px;
+    height: 200px;
+    border-radius: 0;  /* Remove card border-radius if you want flush edges */
+    overflow: hidden;
+    text-align: center;
+    margin: 0;         /* Remove card margin */
+}
+
+main {
+    max-width: 1100px;
+    margin: 0 auto;    /* Remove top/bottom margin */
+    padding: 0;        /* Remove inner padding */
+}
+
+footer {
+    margin: 0;         /* Remove footer margin */
+    padding: 10px;     
+}
+    header {
+      background-color: #3498db;
+      color: white;
+      padding: 40px 20px;
+      text-align: center;
+      font-family: 'Playfair Display', serif;
+    }
+
+    nav {
+      background-color: #2c3e50;
+      display: flex;
+      justify-content: center;
+      font-family: 'Montserrat', sans-serif;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav ul li {
+      margin: 0 10px;
+    }
+
+    nav ul li a {
+      color: white;
+      padding: 15px 20px;
+      text-decoration: none;
+    }
+
+    nav ul li a:hover {
+      background-color: #1abc9c;
+      border-radius: 4px;
+    }
+
+    /* Top cards */
+    .top-cards {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      padding: 20px;
+      flex-wrap: wrap;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .card {
+    position: relative;
+    width: 300px;         /* Fixed width for card */
+    height: 200px;        /* Fixed height for card */
+    border-radius: 8px;
+    overflow: hidden;
+    text-align: center;
+}
+
+.card img {
+    width: 100%;
+    height: 100%;         /* Fill the card */
+    object-fit: cover;    /* Makes sure image covers the card without distortion */
+    display: block;
+}
+
+.overlay-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    text-shadow: 1px 1px 5px rgba(0,0,0,0.7);
+    width: 90%;           /* Optional: keep text inside the card */
+}
+
+
+    .overlay-text strong {
+      display: block;
+      font-size: 1.5em;
+    }
+
+    .overlay-text small {
+      display: block;
+      margin-top: 0.5em;
+      font-size: 1em;
+    }
+
+    main {
+      max-width: 1100px;
+      margin: 20px auto;
+      padding: 0 15px;
+    }
+
+    section {
+      padding: 20px;
+      margin-bottom: 20px;
+      border-radius: 5px;
+      box-shadow: 0 0 5px rgba(0,0,0,0.1);
+    }
+
+    #services { background-color: #fff3e0; }
+    #portfolio { background-color: #2c3e50; color: white; }
+    #contact { background-color: #e8f5e9; }
+
+    footer {
+      background-color: #3498db;
+      color: white;
+      text-align: center;
+      padding: 10px;
+      font-family: 'Montserrat', sans-serif;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .top-cards {
+        flex-direction: column;
+        align-items: center;
+      }
+      .card { width: 90%; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>My CSS Practice Page</h1>
+    <p>Follow this design to learn the basics of CSS layout and styling.</p>
+  </header>
+
+  <nav>
+    <ul aria-label="Primary navigation menu">
+      <li><a href="#">Home</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#portfolio">Portfolio</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Top Cards -->
+  <div class="top-cards" role="region" aria-label="Main page top sections">
+    <article class="card sidebar" tabindex="0">
+      <img src="bg-image2.jpg" alt="Sidebar Image">
+      <div class="overlay-text">
+        <strong>Sidebar</strong>
+        <small>This is the left sidebar. Add your links or widgets here.</small>
+      </div>
+    </article>
+
+    <article class="card main-content" tabindex="0" aria-label="Main content area">
+      <img src="bg-image.jpg" alt="Main Content Image">
+      <div class="overlay-text">
+        <strong>Main Content</strong>
+        <small>This is the main content area. Add your main text and images here.</small>
+      </div>
+    </article>
+
+    <article class="card extra-section" tabindex="0">
+      <img src="bg-image3.jpg" alt="Extra Section Image">
+      <div class="overlay-text">
+        <strong>Extra Section</strong>
+        <small>This is the right column for extra info or ads.</small>
+      </div>
+    </article>
+  </div>
+
+  <main>
+    <section id="services" tabindex="0">
+      <strong>Services</strong>
+      <p>List your services here. You can add cards, images, or descriptions for each service offered.</p>
+    </section>
+    <section id="portfolio" tabindex="0">
+      <strong>Portfolio</strong>
+      <p>Showcase your previous projects, works, or case studies here.</p>
+    </section>
+    <section id="contact" tabindex="0">
+      <strong>Contact</strong>
+      <p>Provide contact details, a form, or social media links for visitors to reach you.</p>
+    </section>
+  </main>
+
+  <footer>
+    © 2025 My CSS Practice Project
+  </footer>
+</body>
+</html>
